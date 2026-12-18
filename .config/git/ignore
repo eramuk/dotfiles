@@ -7,3 +7,8 @@ Thumbs.db
 docker-compose.override.yml
 docker-compose.*.override.yml
 vendor/bundle/
+
+**/.claude/settings.local.json
+*.code-workspace
+
+__pycache__/
